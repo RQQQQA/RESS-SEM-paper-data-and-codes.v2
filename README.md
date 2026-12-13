@@ -9,14 +9,9 @@ Data and code for the paper
 | Folder / file | Content |
 | --- | --- |
 | `data/analysis_dataset_582.csv` | Analysis sample of the paper: 582 crashes, coding corrections applied, model units |
-| `data/codebook.csv`, `data/model_specification.txt` | Variables, roles, units and model equations |
-| `data/data_corrections.md` | Corrections applied to the original file |
-| `data/probit_transformed.xlsx` | Original analysis file (584 records, unaltered) |
 | `data/ALL_DMV_Data_634.xlsx` | The 634 records before listwise deletion (rows 0–583 retained, rows 584–633 deleted) |
-| `data/DMV_AV_Crash_Data_Perfect_Version.xlsx` | Record-level information (manufacturer, date, time, address, narrative) |
 | `code/` | Python scripts |
-| `outputs/` | Result tables written by the scripts |
-| `figures/` | Figs. 1–9 of the paper |
+
 
 ## Model
 
